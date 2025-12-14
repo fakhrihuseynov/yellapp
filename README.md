@@ -1,7 +1,57 @@
 
 # Album Effects: Android Photo Collage & Carousel App (2025)
 
-This mobile app applies **album-style effects** to your uploaded pictures and automatically generates **random layouts**: 4-in-1 frames, collages, carousels, and fresh 2025-style templates. Built with **Kotlin** and **Jetpack Compose (Material 3)** for a modern, fast, and maintainable Android experience. citeturn1search15turn1search31
+This mobile app applies **album-style effects** to your uploaded pictures and automatically generates **random layouts**: 4-in-1 frames, collages, carousels, and fresh 2025-style templates. Built with **Kotlin** and **Jetpack Compose (Material 3)** for a modern, fast, and maintainable Android experience. citeturn1search15turn1search31
+
+---
+
+## 🌐 Web Prototype (Quick Preview)
+
+Before building the full Android app, try our **React-based web prototype** to test the album effects in your browser!
+
+### Quick Start
+```bash
+cd web-prototype
+npm install
+npm start
+```
+
+The app will open at **http://localhost:3000**
+
+### Web Prototype Features
+- ✨ **Upload multiple images** (drag & drop or file picker)
+- 🎨 **Three album effects:**
+  - **4-in-1 Collage**: Classic 2x2 grid with framed borders
+  - **Carousel Slider**: Auto-playing horizontal carousel with smooth transitions
+  - **Polaroid Frames**: Overlapping polaroid-style frames at artistic angles
+- 🎲 **Random effect generator** with popularity-weighted selection
+- 📱 **Material Design 3** inspired UI
+- 🔄 **Reusable architecture** - layout logic structured for future Android (Compose) implementation
+
+### Folder Structure
+```
+web-prototype/
+├── src/
+│   ├── components/
+│   │   ├── ImageUploader.jsx      # Upload UI with drag & drop
+│   │   ├── EffectDisplay.jsx      # Main display controller
+│   │   ├── CollageEffect.jsx      # 4-in-1 grid layout
+│   │   ├── CarouselEffect.jsx     # Swiper-based carousel
+│   │   └── FramedEffect.jsx       # Polaroid composite
+│   ├── utils/
+│   │   ├── layoutEngine.js        # Random effect selection logic
+│   │   └── imageProcessing.js     # Image handling utilities
+│   ├── App.jsx                    # Main app component
+│   └── index.jsx                  # Entry point
+├── package.json
+└── vite.config.js
+```
+
+### Tech Stack (Web)
+- **Framework**: React 18 + Vite
+- **UI Library**: Material-UI (MUI) v5
+- **Carousel**: Swiper.js
+- **Build Tool**: Vite (fast development server)
 
 ---
 
