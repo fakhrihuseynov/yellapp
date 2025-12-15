@@ -5,11 +5,22 @@ Web-based preview of the YellApp album effects application. Built with React and
 ## Features
 
 - 📸 **Image Upload**: Drag & drop or file picker for multiple images
-- 🎨 **Three Album Effects**:
+- 🤖 **AI Image Generation**: Generate images from text prompts using AI (no upload needed!)
+- 🎨 **13 Advanced Album Effects**:
   - **4-in-1 Collage**: Classic 2x2 grid with framed borders
   - **Carousel Slider**: Auto-playing horizontal carousel with smooth transitions  
   - **Polaroid Frames**: Overlapping polaroid-style frames at artistic angles
-- 🎲 **Random Effect Generator**: Weighted random selection based on 2025 trends
+  - **Overlay & Scrim**: Brand color tints and gradient overlays
+  - **Double Exposure**: Surreal blending of multiple images
+  - **Color Splash**: Selective coloring on grayscale
+  - **Glitch Effect**: Cyberpunk RGB distortion and corruption
+  - **Soft Focus**: Dreamy, minimal, vintage moods
+  - **Light Leaks**: Film flare simulation with nostalgic feel
+  - **Glassmorphism**: Modern frosted glass UI elements
+  - **3D Perspective**: Interactive cursor-reactive tilt
+  - **Morphing Animation**: Smooth transitions between images
+  - **High/Low Key**: Bright airy vs dark moody lighting
+- 🎲 **Smart Random Generator**: Weighted selection based on 2025 trends
 - 📱 **Material Design 3**: Modern, clean UI inspired by Material 3
 
 ## Quick Start
@@ -32,23 +43,60 @@ npm run dev
 - **Material-UI (MUI) v5** - Material Design components
 - **Swiper.js** - Touch-enabled carousel
 - **Emotion** - CSS-in-JS styling
+- **Pollinations.AI** - Free AI image generation API
 
 ## Project Structure
 
-```
 src/
 ├── components/
 │   ├── ImageUploader.jsx      # Drag & drop file upload
+│   ├── AIImageGenerator.jsx   # AI image generation with prompts
 │   ├── EffectDisplay.jsx      # Main display controller
 │   ├── CollageEffect.jsx      # 4-in-1 grid layout
 │   ├── CarouselEffect.jsx     # Swiper carousel
-│   └── FramedEffect.jsx       # Polaroid composite
+│   ├── FramedEffect.jsx       # Polaroid composite
+│   ├── OverlayScrimEffect.jsx # Brand overlays & gradients
+│   ├── DoubleExposureEffect.jsx # Surreal blending
+│   ├── ColorSplashEffect.jsx  # Selective coloring
+│   ├── GlitchEffect.jsx       # Cyberpunk distortion
+│   ├── SoftFocusEffect.jsx    # Dreamy moods
+│   ├── LightLeaksEffect.jsx   # Film flare simulation
+│   ├── GlassmorphismEffect.jsx # Frosted glass UI
+│   ├── Perspective3DEffect.jsx # Interactive 3D tilt
+│   ├── MorphingEffect.jsx     # Smooth transitions
+│   └── HighLowKeyEffect.jsx   # Lighting styles
 ├── utils/
 │   ├── layoutEngine.js        # Effect selection logic (reusable for Android)
-│   └── imageProcessing.js     # Image validation & processing
+│   ├── imageProcessing.js     # Image validation & processing
+│   └── aiImageGeneration.js   # AI generation utilities
 ├── App.jsx                    # Main application
+└── index.jsx                  # Entry pointation
 └── index.jsx                  # Entry point
 ```
+
+## How to Use
+
+### Option 1: Upload Photos
+1. Click on the **"Upload Photos"** tab
+2. Drag & drop images or click "Choose Images"
+3. Upload 1-16 photos (JPEG, PNG, WebP, GIF)
+4. Click "Generate Random Effect" to apply effects
+
+### Option 2: AI Generate Images
+1. Click on the **"AI Generate"** tab
+2. Enter a text prompt describing your desired image
+   - Example: "A beautiful sunset over mountain peaks, vibrant colors"
+3. Select how many images to generate (1-8)
+4. Click "Generate" or press Enter
+5. Wait a few seconds for AI to create your images
+6. Click "Generate Random Effect" to apply effects
+
+### Tips for AI Generation
+- Be descriptive and specific
+- Include style keywords (photorealistic, artistic, minimalist, cyberpunk)
+- Mention colors, lighting, and mood
+- Click the lightbulb icon 💡 for random prompt ideas
+- Each generation uses a random seed for variety
 
 ## Reusable Architecture
 

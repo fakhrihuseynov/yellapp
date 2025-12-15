@@ -3,6 +3,16 @@ import { Box, Paper, Typography } from '@mui/material';
 import CollageEffect from './CollageEffect';
 import CarouselEffect from './CarouselEffect';
 import FramedEffect from './FramedEffect';
+import OverlayScrimEffect from './OverlayScrimEffect';
+import DoubleExposureEffect from './DoubleExposureEffect';
+import ColorSplashEffect from './ColorSplashEffect';
+import GlitchEffect from './GlitchEffect';
+import SoftFocusEffect from './SoftFocusEffect';
+import LightLeaksEffect from './LightLeaksEffect';
+import GlassmorphismEffect from './GlassmorphismEffect';
+import Perspective3DEffect from './Perspective3DEffect';
+import MorphingEffect from './MorphingEffect';
+import HighLowKeyEffect from './HighLowKeyEffect';
 import { EFFECT_TYPES } from '../utils/layoutEngine';
 
 /**
@@ -64,6 +74,36 @@ const EffectDisplay = ({ images, currentEffect }) => {
       
       case EFFECT_TYPES.FRAMED:
         return <FramedEffect images={images} />;
+      
+      case EFFECT_TYPES.OVERLAY_SCRIM:
+        return <OverlayScrimEffect images={images} />;
+      
+      case EFFECT_TYPES.DOUBLE_EXPOSURE:
+        return <DoubleExposureEffect images={images} />;
+      
+      case EFFECT_TYPES.COLOR_SPLASH:
+        return <ColorSplashEffect images={images} />;
+      
+      case EFFECT_TYPES.GLITCH:
+        return <GlitchEffect images={images} />;
+      
+      case EFFECT_TYPES.SOFT_FOCUS:
+        return <SoftFocusEffect images={images} />;
+      
+      case EFFECT_TYPES.LIGHT_LEAKS:
+        return <LightLeaksEffect images={images} />;
+      
+      case EFFECT_TYPES.GLASSMORPHISM:
+        return <GlassmorphismEffect images={images} />;
+      
+      case EFFECT_TYPES.PERSPECTIVE_3D:
+        return <Perspective3DEffect images={images} />;
+      
+      case EFFECT_TYPES.MORPHING:
+        return <MorphingEffect images={images} />;
+      
+      case EFFECT_TYPES.HIGH_LOW_KEY:
+        return <HighLowKeyEffect images={images} />;
       
       default:
         return (
