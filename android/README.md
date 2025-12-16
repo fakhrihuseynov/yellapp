@@ -160,7 +160,7 @@ implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0")
 
 - **Service**: Pollinations.AI (free, no API key required)
 - **Endpoint**: `https://image.pollinations.ai/prompt/{encoded_prompt}`
-- **Translation**: Azerbaijani → English (50+ word dictionary)
+- **Translation**: Azerbaijani -> English (50+ word dictionary)
 - **Special Handling**: Azerbaijan flag prompts with detailed descriptors
 
 ## Azerbaijani Support
@@ -169,7 +169,7 @@ Supported words include:
 - **Nature**: dağ (mountain), göl (lake), çiçək (flower)
 - **Colors**: qırmızı (red), göy (blue), yaşıl (green)
 - **Common**: gözəl (beautiful), şəhər (city)
-- **Flag**: Azərbaycan bayrağı → detailed flag description
+- **Flag**: Azərbaycan bayrağı -> detailed flag description
 
 ## Theme Colors
 

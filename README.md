@@ -88,7 +88,7 @@ web-prototype/
 
 ## Quick Start (Android Studio)
 1. **Install Android Studio (stable)** — Otter 2 Feature Drop (2025.2.2). citeturn1search20
-2. **Create a new project** → *Empty Compose Activity* → Language: **Kotlin**.
+2. **Create a new project** -> *Empty Compose Activity* -> Language: **Kotlin**.
 3. **Configure Gradle (build.gradle.kts):**
    ```kotlin
    android {
@@ -146,7 +146,7 @@ web-prototype/
 You can scaffold and iterate on the project in **VS Code** using **Copilot Chat & Agent mode**:
 
 1. **Install** VS Code + *GitHub Copilot* and *GitHub Copilot Chat* extensions. citeturn1search60
-2. **Open Copilot Edits** → select **Agent** mode; prompt it to *create an Android (Kotlin, Compose) app* with our Gradle config and dependencies. citeturn1search43
+2. **Open Copilot Edits** -> select **Agent** mode; prompt it to *create an Android (Kotlin, Compose) app* with our Gradle config and dependencies. citeturn1search43
 3. To delegate background tasks (e.g., *add collage generator*, *write unit tests*), use the `#copilotCodingAgent` tool from Copilot Chat; Copilot opens a **draft PR** and works in a cloud dev environment you can review in VS Code. citeturn1search44
 4. For chat workflows and inline edits, follow the VS Code **Getting started with chat** tutorial. citeturn1search58
 
@@ -174,8 +174,8 @@ You can scaffold and iterate on the project in **VS Code** using **Copilot Chat 
 ## Build & Run
 ```bash
 # From Android Studio
-Build → Make Project
-Run → Select device/emulator
+Build -> Make Project
+Run -> Select device/emulator
 
 # From Gradle (CLI)
 ./gradlew assembleDebug
