@@ -1,0 +1,30 @@
+# Gradle files
+.gradle/
+gradle.properties
+local.properties
+*.iml
+
+# Build outputs
+build/
+*/build/
+app/build/
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# Captures and native build
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin
+*.kotlin_module
+.kotlin/
+
+# Android Studio
+*.apk
+*.ap_
+*.aab
+output.json
