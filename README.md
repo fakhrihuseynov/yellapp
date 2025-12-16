@@ -62,12 +62,12 @@ web-prototype/
 ---
 
 ## Tech Stack (2025‑ready)
-- **Language:** Kotlin — Google’s preferred modern language for Android development; concise, safe, interoperable with Java. citeturn1search15
-- **UI:** Jetpack Compose with **Material Design 3** (M3) — expressive theming, dynamic color, and updated components. citeturn1search31
-- **Carousels:** Compose **HorizontalMultiBrowseCarousel**, **HorizontalUncontainedCarousel**, and (M3 1.4.0) **HorizontalCenteredHeroCarousel** for hero layouts. citeturn1search7turn1search9turn1search36
-- **IDE:** Android Studio **Otter 2 Feature Drop (2025.2.2)** — latest stable channel. citeturn1search20turn1search22
-- **Android OS/APIs:** Target **Android 15 (API level 35)** per Google Play requirements effective **Aug 31, 2025**; compileSdk 35; recommended **minSdk 23+** to align with current AndroidX/Compose baselines. citeturn1search38turn1search37turn1search39
-- **AI assistance:** GitHub Copilot **Chat & Agent mode** integrated with VS Code for multi‑step coding tasks and automated PRs. citeturn1search43turn1search44
+- **Language:** Kotlin — Google’s preferred modern language for Android development; concise, safe, interoperable with Java.
+- **UI:** Jetpack Compose with **Material Design 3** (M3) — expressive theming, dynamic color, and updated components.
+- **Carousels:** Compose **HorizontalMultiBrowseCarousel**, **HorizontalUncontainedCarousel**, and (M3 1.4.0) **HorizontalCenteredHeroCarousel** for hero layouts.
+- **IDE:** Android Studio **Otter 2 Feature Drop (2025.2.2)** — latest stable channel.
+- **Android OS/APIs:** Target **Android 15 (API level 35)** per Google Play requirements effective **Aug 31, 2025**; compileSdk 35; recommended **minSdk 23+** to align with current AndroidX/Compose baselines.
+- **AI assistance:** GitHub Copilot **Chat & Agent mode** integrated with VS Code for multi‑step coding tasks and automated PRs.
 
 ---
 
