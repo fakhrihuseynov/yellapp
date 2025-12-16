@@ -1,0 +1,17 @@
+#!/bin/sh
+
+##############################################################################
+# Gradle wrapper script
+##############################################################################
+
+APP_NAME="Gradle"
+APP_BASE_NAME=$(basename "$0")
+
+# Add default JVM options here
+DEFAULT_JVM_OPTS='"-Xmx64m" "-Xms64m"'
+
+GRADLE_VERSION=8.2
+GRADLE_ZIP=gradle-${GRADLE_VERSION}-bin.zip
+GRADLE_URL=https://services.gradle.org/distributions/${GRADLE_ZIP}
+
+exec gradle "$@"

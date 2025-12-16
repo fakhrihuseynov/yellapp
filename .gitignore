@@ -1,0 +1,30 @@
+# Android
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/.idea/
+android/*.iml
+android/.DS_Store
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+output.json
+
+# Web prototype
+web-prototype/node_modules/
+web-prototype/.next/
+web-prototype/dist/
+web-prototype/.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
